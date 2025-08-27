@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Clash 2025</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">⚡ CodeClash</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#leaderboard">Leaderboard</a></li>
+      <li><a href="#login">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Code. Compete. Conquer.</h1>
+    <p>Welcome to the ultimate coding battle of 2025. Show your skills. Claim your victory.</p>
+    <div id="countdown"></div>
+    <a href="#register" class="btn">Register Now</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About the Competition</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Eligibility</h3>
+        <p>Open for all students passionate about coding.</p>
+      </div>
+      <div class="card">
+        <h3>Timeline</h3>
+        <p>Registration closes on <b>Sept 30</b>. Competition starts <b>Oct 5</b>.</p>
+      </div>
+      <div class="card">
+        <h3>Rules</h3>
+        <p>Individual participation. No plagiarism. Original solutions only.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Section -->
+  <section id="register" class="register">
+    <h2>Register Now</h2>
+    <form id="regForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="College / Organization" required>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+    <p id="successMsg"></p>
+  </section>
+
+  <!-- Leaderboard Section -->
+  <section id="leaderboard" class="leaderboard">
+    <h2>Live top 10 Leaderboard👑</h2>
+    <table>
+      <thead>
+        <tr><th>Rank</th><th>Name</th><th>Score</th></tr>
+      </thead>
+      <tbody id="leaderboardData">
+        <tr><td>1</td><td>Aryan</td><td>98</td></tr>
+        <tr><td>2</td><td>Meera</td><td>97</td></tr>
+        <tr><td>3</td><td>Rahul</td><td>96</td></tr>
+         <tr><td>4</td><td>Abhi</td><td>94</td></tr>
+        <tr><td>5</td><td>Manash</td><td>93</td></tr>
+        <tr><td>6</td><td>Raj</td><td>93</td></tr>
+         <tr><td>7</td><td>Akash</td><td>92</td></tr>
+        <tr><td>8</td><td>Cintu</td><td>91</td></tr>
+        <tr><td>9</td><td>Utpal</td><td>90</td></tr>
+        <tr><td>10</td><td>Pol</td><td>87</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Login Section -->
+  <section id="login" class="login">
+    <div class="login-box">
+      <h2>Welcome Back 👋</h2>
+      <form id="loginForm">
+        <div class="input-group">
+          <input type="text" required>
+          <label>Username / Email</label>
+        </div>
+        <div class="input-group">
+          <input type="password" required>
+          <label>Password</label>
+        </div>
+        <button type="submit" class="btn">Login</button>
+      </form>
+      <p class="signup-text">New here? <a href="#register">Register Now</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 CodeClash | Built with ❤ for coders</p>
+    <button id="themeToggle">🌙 Toggle Theme</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
